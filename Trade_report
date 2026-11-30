@@ -1,15 +1,124 @@
 
 ********************************************************************************
-Trades report produced on 27/11/2026 22:49 from 26/11/2026 22:49 to 27/11/2026 22:49
+Trades report produced on 30/11/2026 22:49 from 29/11/2026 22:49 to 30/11/2026 22:49
 ********************************************************************************
 
 
-No trades
-No trades
-No trades
-No trades
-No trades
-No trades
+
+============================================================================================
+                                       Broker orders                                        
+============================================================================================
+
+      instrument_code     strategy_name contract_date       fill_datetime fill  filled_price
+36729             CAD  dynamic_TF_carry    [20261200] 2026-11-30 15:00:05  [1]       0.70145
+36730       EUR_micro  dynamic_TF_carry    [20261200] 2026-11-30 15:00:09  [1]       1.08910
+36728           SHATZ  dynamic_TF_carry    [20261200] 2026-11-30 10:28:46  [1]     105.03000
+36727           SHATZ  dynamic_TF_carry    [20261200] 2026-11-30 10:26:57  [1]     105.03500
+
+
+======================================================================================================================================================
+                                                                        Delays                                                                        
+======================================================================================================================================================
+
+      instrument_code     strategy_name parent_reference_datetime      submit_datetime        fill_datetime submit_minus_generated filled_minus_submit
+36728           SHATZ  dynamic_TF_carry       2026-11-30 09:00:00  2026-11-30 10:27:21  2026-11-30 10:28:46                 5241.0                85.0
+36727           SHATZ  dynamic_TF_carry       2026-11-30 09:00:00  2026-11-30 10:26:57  2026-11-30 10:26:57                 5217.0                 0.0
+36729             CAD  dynamic_TF_carry       2026-11-27 23:00:00  2026-11-30 15:00:05  2026-11-30 15:00:05               230405.0                 0.0
+36730       EUR_micro  dynamic_TF_carry       2026-11-27 23:00:00  2026-11-30 15:00:07  2026-11-30 15:00:09               230407.0                 2.0
+
+
+================================================================================================================================================================================================================================
+                                                                                                    Slippage (ticks per lot)                                                                                                    
+================================================================================================================================================================================================================================
+
+      instrument_code     strategy_name trade parent_reference_price parent_limit_price mid_price side_price offside_price limit_price filled_price     delay   bid_ask execution versus_limit versus_parent_limit total_trading
+36728           SHATZ  dynamic_TF_carry   [1]                105.025               None  105.0325    105.035        105.03      105.03       105.03   -0.0075   -0.0025     0.005          0.0                 NaN        0.0025
+36727           SHATZ  dynamic_TF_carry   [1]                105.025               None  105.0175     105.02       105.015     105.015      105.035    0.0075   -0.0025    -0.015        -0.02                 NaN       -0.0175
+36729             CAD  dynamic_TF_carry   [1]                0.70245               None  0.701425    0.70145        0.7014      0.7014      0.70145  0.001025 -0.000025       0.0     -0.00005                 NaN     -0.000025
+36730       EUR_micro  dynamic_TF_carry   [1]                 1.0944               None   1.08915     1.0892        1.0891      1.0891       1.0891   0.00525  -0.00005    0.0001          0.0                 NaN       0.00005
+
+
+==============================================================================================================================================================
+                                                     Slippage (normalised by annual vol, BP of annual SR)                                                     
+==============================================================================================================================================================
+
+      instrument_code     strategy_name trade last_annual_vol   delay_vol bid_ask_vol execution_vol versus_limit_vol versus_parent_limit_vol total_trading_vol
+36728           SHATZ  dynamic_TF_carry   [1]        1.246987  -60.144978  -20.048326     40.096652              0.0                     NaN         20.048326
+36727           SHATZ  dynamic_TF_carry   [1]        1.246987   60.144978  -20.048326   -120.289956      -160.386607                     NaN       -140.338282
+36729             CAD  dynamic_TF_carry   [1]        0.037059  276.585114   -6.745978           0.0       -13.491957                     NaN         -6.745978
+36730       EUR_micro  dynamic_TF_carry   [1]        0.067879  773.440159   -7.366097     14.732194              0.0                     NaN          7.366097
+
+
+=======================================================================================================================================================================
+                                                                      Slippage (In base currency)                                                                      
+=======================================================================================================================================================================
+
+      instrument_code     strategy_name trade value_of_price_point delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
+36728           SHATZ  dynamic_TF_carry   [1]           834.664323  -6.259982    -2.086661       4.173322               0.0                      NaN           2.086661
+36727           SHATZ  dynamic_TF_carry   [1]           834.664323   6.259982    -2.086661     -12.519965        -16.693286                      NaN         -14.606626
+36729             CAD  dynamic_TF_carry   [1]         76420.465401  78.330977    -1.910512            0.0         -3.821023                      NaN          -1.910512
+36730       EUR_micro  dynamic_TF_carry   [1]          9552.558175   50.15093    -0.477628       0.955256               0.0                      NaN           0.477628
+
+delay_cash Sum
+                                 delay_cash
+strategy_name    instrument_code           
+dynamic_TF_carry CAD              78.330977
+                 EUR_micro         50.15093
+                 SHATZ                  0.0
+delay_cash Total Sum
+                  delay_cash
+strategy_name               
+dynamic_TF_carry  128.481907
+bid_ask_cash Sum
+                                 bid_ask_cash
+strategy_name    instrument_code             
+dynamic_TF_carry CAD                -1.910512
+                 EUR_micro          -0.477628
+                 SHATZ              -4.173322
+bid_ask_cash Total Sum
+                 bid_ask_cash
+strategy_name                
+dynamic_TF_carry    -6.561461
+execution_cash Sum
+                                 execution_cash
+strategy_name    instrument_code               
+dynamic_TF_carry CAD                        0.0
+                 EUR_micro             0.955256
+                 SHATZ                -8.346643
+execution_cash Total Sum
+                 execution_cash
+strategy_name                  
+dynamic_TF_carry      -7.391387
+versus_limit_cash Sum
+                                 versus_limit_cash
+strategy_name    instrument_code                  
+dynamic_TF_carry CAD                     -3.821023
+                 EUR_micro                     0.0
+                 SHATZ                  -16.693286
+versus_limit_cash Total Sum
+                 versus_limit_cash
+strategy_name                     
+dynamic_TF_carry         -20.51431
+versus_parent_limit_cash Sum
+                                 versus_parent_limit_cash
+strategy_name    instrument_code                         
+dynamic_TF_carry CAD                                    0
+                 EUR_micro                              0
+                 SHATZ                                  0
+versus_parent_limit_cash Total Sum
+                 versus_parent_limit_cash
+strategy_name                            
+dynamic_TF_carry                        0
+total_trading_cash Sum
+                                 total_trading_cash
+strategy_name    instrument_code                   
+dynamic_TF_carry CAD                      -1.910512
+                 EUR_micro                 0.477628
+                 SHATZ                   -12.519965
+total_trading_cash Total Sum
+                 total_trading_cash
+strategy_name                      
+dynamic_TF_carry         -13.952849
 
 ********************************************************************************
                                  END OF REPORT                                  
