@@ -1,6 +1,6 @@
 
 ********************************************************************************
-Trades report produced on 08/12/2026 22:49 from 07/12/2026 22:49 to 08/12/2026 22:49
+Trades report produced on 09/12/2026 22:49 from 08/12/2026 22:49 to 09/12/2026 22:49
 ********************************************************************************
 
 
@@ -10,10 +10,7 @@ Trades report produced on 08/12/2026 22:49 from 07/12/2026 22:49 to 08/12/2026 2
 =============================================================================================
 
       instrument_code     strategy_name contract_date       fill_datetime  fill  filled_price
-36751             BTP  dynamic_TF_carry    [20270300] 2026-12-08 08:00:09   [1]      113.8500
-36753             CHF  dynamic_TF_carry    [20270300] 2026-12-08 15:00:06  [-1]        1.1826
-36754       EUR_micro  dynamic_TF_carry    [20270300] 2026-12-08 15:00:09   [1]        1.0900
-36752      GOLD_micro  dynamic_TF_carry    [20270200] 2026-12-08 14:00:10   [1]     3794.0000
+36755       EUR_micro  dynamic_TF_carry    [20270300] 2026-12-09 15:00:03  [-1]        1.0921
 
 
 ======================================================================================================================================================
@@ -21,21 +18,15 @@ Trades report produced on 08/12/2026 22:49 from 07/12/2026 22:49 to 08/12/2026 2
 ======================================================================================================================================================
 
       instrument_code     strategy_name parent_reference_datetime      submit_datetime        fill_datetime submit_minus_generated filled_minus_submit
-36751             BTP  dynamic_TF_carry       2026-12-07 00:00:00  2026-12-08 08:00:07  2026-12-08 08:00:09               115207.0                 2.0
-36752      GOLD_micro  dynamic_TF_carry       2026-12-07 00:00:00  2026-12-08 14:00:10  2026-12-08 14:00:10               136810.0                 0.0
-36754       EUR_micro  dynamic_TF_carry       2026-12-07 00:00:00  2026-12-08 15:00:08  2026-12-08 15:00:09               140408.0                 1.0
-36753             CHF  dynamic_TF_carry       2026-12-07 00:00:00  2026-12-08 15:00:05  2026-12-08 15:00:06               140405.0                 1.0
+36755       EUR_micro  dynamic_TF_carry       2026-12-08 00:00:00  2026-12-09 15:00:01  2026-12-09 15:00:03               140401.0                 2.0
 
 
-=============================================================================================================================================================================================================================
-                                                                                                  Slippage (ticks per lot)                                                                                                   
-=============================================================================================================================================================================================================================
+============================================================================================================================================================================================================================
+                                                                                                  Slippage (ticks per lot)                                                                                                  
+============================================================================================================================================================================================================================
 
-      instrument_code     strategy_name trade parent_reference_price parent_limit_price mid_price side_price offside_price limit_price filled_price   delay  bid_ask execution versus_limit versus_parent_limit total_trading
-36751             BTP  dynamic_TF_carry   [1]                  113.7               None   113.845     113.85        113.84      113.84       113.85  -0.145   -0.005       0.0        -0.01                 NaN        -0.005
-36752      GOLD_micro  dynamic_TF_carry   [1]                 3798.8               None    3794.0     3794.1        3793.9      3793.9       3794.0     4.8     -0.1       0.1         -0.1                 NaN           0.0
-36754       EUR_micro  dynamic_TF_carry   [1]                 1.0919               None    1.0899       1.09        1.0898      1.0898         1.09   0.002  -0.0001       0.0      -0.0002                 NaN       -0.0001
-36753             CHF  dynamic_TF_carry  [-1]                 1.1874               None    1.1827    1.18265       1.18275     1.18275       1.1826 -0.0047 -0.00005  -0.00005     -0.00015                 NaN       -0.0001
+      instrument_code     strategy_name trade parent_reference_price parent_limit_price mid_price side_price offside_price limit_price filled_price   delay bid_ask execution versus_limit versus_parent_limit total_trading
+36755       EUR_micro  dynamic_TF_carry  [-1]                  1.091               None    1.0922     1.0921        1.0923      1.0923       1.0921  0.0012 -0.0001      -0.0      -0.0002                 NaN       -0.0001
 
 
 ==============================================================================================================================================================
@@ -43,73 +34,52 @@ Trades report produced on 08/12/2026 22:49 from 07/12/2026 22:49 to 08/12/2026 2
 ==============================================================================================================================================================
 
       instrument_code     strategy_name trade last_annual_vol   delay_vol bid_ask_vol execution_vol versus_limit_vol versus_parent_limit_vol total_trading_vol
-36751             BTP  dynamic_TF_carry   [1]        6.374085 -227.483622   -7.844263           0.0       -15.688526                     NaN         -7.844263
-36752      GOLD_micro  dynamic_TF_carry   [1]     1056.731614   45.423076   -0.946314      0.946314        -0.946314                     NaN               0.0
-36754       EUR_micro  dynamic_TF_carry   [1]        0.063503  314.946239  -15.747312           0.0       -31.494624                     NaN        -15.747312
-36753             CHF  dynamic_TF_carry  [-1]         0.08648 -543.479829     -5.7817       -5.7817       -17.345101                     NaN        -11.563401
+36755       EUR_micro  dynamic_TF_carry  [-1]        0.062792  191.108472  -15.925706          -0.0       -31.851412                     NaN        -15.925706
 
 
-========================================================================================================================================================================
-                                                                      Slippage (In base currency)                                                                       
-========================================================================================================================================================================
+=======================================================================================================================================================================
+                                                                      Slippage (In base currency)                                                                      
+=======================================================================================================================================================================
 
-      instrument_code     strategy_name trade value_of_price_point  delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
-36751             BTP  dynamic_TF_carry   [1]           836.770817 -121.331769    -4.183854            0.0         -8.367708                      NaN          -4.183854
-36752      GOLD_micro  dynamic_TF_carry   [1]              7.69586   36.940126    -0.769586       0.769586         -0.769586                      NaN                0.0
-36754       EUR_micro  dynamic_TF_carry   [1]          9619.824534   19.239649    -0.961982            0.0         -1.923965                      NaN          -0.961982
-36753             CHF  dynamic_TF_carry  [-1]         96198.245344 -452.131753    -4.809912      -4.809912        -14.429737                      NaN          -9.619825
+      instrument_code     strategy_name trade value_of_price_point delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
+36755       EUR_micro  dynamic_TF_carry  [-1]          9612.057365  11.534469    -0.961206           -0.0         -1.922411                      NaN          -0.961206
 
 delay_cash Sum
-                                  delay_cash
-strategy_name    instrument_code            
-dynamic_TF_carry BTP             -121.331769
-                 CHF             -452.131753
-                 EUR_micro         19.239649
-                 GOLD_micro        36.940126
+                                 delay_cash
+strategy_name    instrument_code           
+dynamic_TF_carry EUR_micro        11.534469
 delay_cash Total Sum
-                  delay_cash
-strategy_name               
-dynamic_TF_carry -517.283746
+                 delay_cash
+strategy_name              
+dynamic_TF_carry  11.534469
 bid_ask_cash Sum
                                  bid_ask_cash
 strategy_name    instrument_code             
-dynamic_TF_carry BTP                -4.183854
-                 CHF                -4.809912
-                 EUR_micro          -0.961982
-                 GOLD_micro         -0.769586
+dynamic_TF_carry EUR_micro          -0.961206
 bid_ask_cash Total Sum
                  bid_ask_cash
 strategy_name                
-dynamic_TF_carry   -10.725335
+dynamic_TF_carry    -0.961206
 execution_cash Sum
                                  execution_cash
 strategy_name    instrument_code               
-dynamic_TF_carry BTP                        0.0
-                 CHF                  -4.809912
-                 EUR_micro                  0.0
-                 GOLD_micro            0.769586
+dynamic_TF_carry EUR_micro                 -0.0
 execution_cash Total Sum
                  execution_cash
 strategy_name                  
-dynamic_TF_carry      -4.040326
+dynamic_TF_carry           -0.0
 versus_limit_cash Sum
                                  versus_limit_cash
 strategy_name    instrument_code                  
-dynamic_TF_carry BTP                     -8.367708
-                 CHF                    -14.429737
-                 EUR_micro               -1.923965
-                 GOLD_micro              -0.769586
+dynamic_TF_carry EUR_micro               -1.922411
 versus_limit_cash Total Sum
                  versus_limit_cash
 strategy_name                     
-dynamic_TF_carry        -25.490996
+dynamic_TF_carry         -1.922411
 versus_parent_limit_cash Sum
                                  versus_parent_limit_cash
 strategy_name    instrument_code                         
-dynamic_TF_carry BTP                                    0
-                 CHF                                    0
-                 EUR_micro                              0
-                 GOLD_micro                             0
+dynamic_TF_carry EUR_micro                              0
 versus_parent_limit_cash Total Sum
                  versus_parent_limit_cash
 strategy_name                            
@@ -117,14 +87,11 @@ dynamic_TF_carry                        0
 total_trading_cash Sum
                                  total_trading_cash
 strategy_name    instrument_code                   
-dynamic_TF_carry BTP                      -4.183854
-                 CHF                      -9.619825
-                 EUR_micro                -0.961982
-                 GOLD_micro                     0.0
+dynamic_TF_carry EUR_micro                -0.961206
 total_trading_cash Total Sum
                  total_trading_cash
 strategy_name                      
-dynamic_TF_carry         -14.765661
+dynamic_TF_carry          -0.961206
 
 ********************************************************************************
                                  END OF REPORT                                  
