@@ -1,6 +1,6 @@
 
 ********************************************************************************
-Trades report produced on 09/12/2026 22:49 from 08/12/2026 22:49 to 09/12/2026 22:49
+Trades report produced on 10/12/2026 22:49 from 09/12/2026 22:49 to 10/12/2026 22:49
 ********************************************************************************
 
 
@@ -10,7 +10,12 @@ Trades report produced on 09/12/2026 22:49 from 08/12/2026 22:49 to 09/12/2026 2
 =============================================================================================
 
       instrument_code     strategy_name contract_date       fill_datetime  fill  filled_price
-36755       EUR_micro  dynamic_TF_carry    [20270300] 2026-12-09 15:00:03  [-1]        1.0921
+36759         BITCOIN  dynamic_TF_carry    [20270100] 2026-12-10 15:00:06  [-1]      48110.00
+36756            BUND  dynamic_TF_carry    [20270300] 2026-12-10 08:00:07   [1]        124.08
+36757         COTTON2  dynamic_TF_carry    [20270500] 2026-12-10 14:00:07   [1]         92.33
+36758   CRUDE_W_micro  dynamic_TF_carry    [20270300] 2026-12-10 14:00:15  [-1]         80.74
+36761         LIVECOW  dynamic_TF_carry    [20270400] 2026-12-10 15:30:26  [-1]        222.60
+36760           WHEAT  dynamic_TF_carry    [20271200] 2026-12-10 15:30:14  [-1]        621.00
 
 
 ======================================================================================================================================================
@@ -18,7 +23,12 @@ Trades report produced on 09/12/2026 22:49 from 08/12/2026 22:49 to 09/12/2026 2
 ======================================================================================================================================================
 
       instrument_code     strategy_name parent_reference_datetime      submit_datetime        fill_datetime submit_minus_generated filled_minus_submit
-36755       EUR_micro  dynamic_TF_carry       2026-12-08 00:00:00  2026-12-09 15:00:01  2026-12-09 15:00:03               140401.0                 2.0
+36756            BUND  dynamic_TF_carry       2026-12-09 00:00:00  2026-12-10 08:00:06  2026-12-10 08:00:07               115206.0                 1.0
+36757         COTTON2  dynamic_TF_carry       2026-12-09 00:00:00  2026-12-10 14:00:06  2026-12-10 14:00:07               136806.0                 1.0
+36758   CRUDE_W_micro  dynamic_TF_carry       2026-12-09 00:00:00  2026-12-10 14:00:13  2026-12-10 14:00:15               136813.0                 2.0
+36759         BITCOIN  dynamic_TF_carry       2026-12-09 00:00:00  2026-12-10 15:00:04  2026-12-10 15:00:06               140404.0                 2.0
+36760           WHEAT  dynamic_TF_carry       2026-12-09 00:00:00  2026-12-10 15:30:07  2026-12-10 15:30:14               142207.0                 7.0
+36761         LIVECOW  dynamic_TF_carry       2026-12-09 00:00:00  2026-12-10 15:30:16  2026-12-10 15:30:26               142216.0                10.0
 
 
 ============================================================================================================================================================================================================================
@@ -26,7 +36,12 @@ Trades report produced on 09/12/2026 22:49 from 08/12/2026 22:49 to 09/12/2026 2
 ============================================================================================================================================================================================================================
 
       instrument_code     strategy_name trade parent_reference_price parent_limit_price mid_price side_price offside_price limit_price filled_price   delay bid_ask execution versus_limit versus_parent_limit total_trading
-36755       EUR_micro  dynamic_TF_carry  [-1]                  1.091               None    1.0922     1.0921        1.0923      1.0923       1.0921  0.0012 -0.0001      -0.0      -0.0002                 NaN       -0.0001
+36756            BUND  dynamic_TF_carry   [1]                 123.91               None   124.085     124.09        124.08      124.08       124.08  -0.175  -0.005      0.01          0.0                 NaN         0.005
+36757         COTTON2  dynamic_TF_carry   [1]                  92.17               None     92.47      92.49         92.45       92.45        92.33    -0.3   -0.02      0.16         0.12                 NaN          0.14
+36758   CRUDE_W_micro  dynamic_TF_carry  [-1]                   80.3               None    80.785      80.77          80.8        80.8        80.74   0.485  -0.015     -0.03        -0.06                 NaN        -0.045
+36759         BITCOIN  dynamic_TF_carry  [-1]                50585.0               None   48142.5    48120.0       48165.0     48165.0      48110.0 -2442.5   -22.5     -10.0        -55.0                 NaN         -32.5
+36760           WHEAT  dynamic_TF_carry  [-1]                 615.75               None   620.875     620.75         621.0       621.0        621.0   5.125  -0.125      0.25         -0.0                 NaN         0.125
+36761         LIVECOW  dynamic_TF_carry  [-1]                 223.05               None  222.6375      222.6       222.675     222.675        222.6 -0.4125 -0.0375      -0.0       -0.075                 NaN       -0.0375
 
 
 ==============================================================================================================================================================
@@ -34,52 +49,87 @@ Trades report produced on 09/12/2026 22:49 from 08/12/2026 22:49 to 09/12/2026 2
 ==============================================================================================================================================================
 
       instrument_code     strategy_name trade last_annual_vol   delay_vol bid_ask_vol execution_vol versus_limit_vol versus_parent_limit_vol total_trading_vol
-36755       EUR_micro  dynamic_TF_carry  [-1]        0.062792  191.108472  -15.925706          -0.0       -31.851412                     NaN        -15.925706
+36756            BUND  dynamic_TF_carry   [1]        5.847099 -299.293705   -8.551249     17.102497              0.0                     NaN          8.551249
+36757         COTTON2  dynamic_TF_carry   [1]       16.437473 -182.509806   -12.16732     97.338563        73.003923                     NaN         85.171243
+36758   CRUDE_W_micro  dynamic_TF_carry  [-1]       30.504529  158.992786   -4.917303     -9.834605       -19.669211                     NaN        -14.751908
+36759         BITCOIN  dynamic_TF_carry  [-1]    37868.407787 -644.996751   -5.941628     -2.640724        -14.52398                     NaN         -8.582352
+36760           WHEAT  dynamic_TF_carry  [-1]      119.145555  430.146135  -10.491369     20.982738             -0.0                     NaN         10.491369
+36761         LIVECOW  dynamic_TF_carry  [-1]       34.885698   -118.2433  -10.749391          -0.0       -21.498782                     NaN        -10.749391
 
 
-=======================================================================================================================================================================
-                                                                      Slippage (In base currency)                                                                      
-=======================================================================================================================================================================
+========================================================================================================================================================================
+                                                                      Slippage (In base currency)                                                                       
+========================================================================================================================================================================
 
-      instrument_code     strategy_name trade value_of_price_point delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
-36755       EUR_micro  dynamic_TF_carry  [-1]          9612.057365  11.534469    -0.961206           -0.0         -1.922411                      NaN          -0.961206
+      instrument_code     strategy_name trade value_of_price_point  delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
+36756            BUND  dynamic_TF_carry   [1]           834.637214 -146.061513    -4.173186       8.346372               0.0                      NaN           4.173186
+36757         COTTON2  dynamic_TF_carry   [1]           383.494401  -115.04832    -7.669888      61.359104         46.019328                      NaN          53.689216
+36758   CRUDE_W_micro  dynamic_TF_carry  [-1]             76.69888   37.198957    -1.150483      -2.300966         -4.601933                      NaN           -3.45145
+36759         BITCOIN  dynamic_TF_carry  [-1]             0.076699 -187.337015    -1.725725      -0.766989         -4.218438                      NaN          -2.492714
+36760           WHEAT  dynamic_TF_carry  [-1]             38.34944  196.540881     -4.79368        9.58736              -0.0                      NaN            4.79368
+36761         LIVECOW  dynamic_TF_carry  [-1]           306.795521 -126.553152   -11.504832           -0.0        -23.009664                      NaN         -11.504832
 
 delay_cash Sum
-                                 delay_cash
-strategy_name    instrument_code           
-dynamic_TF_carry EUR_micro        11.534469
+                                  delay_cash
+strategy_name    instrument_code            
+dynamic_TF_carry BITCOIN         -187.337015
+                 BUND            -146.061513
+                 COTTON2          -115.04832
+                 CRUDE_W_micro     37.198957
+                 LIVECOW         -126.553152
+                 WHEAT            196.540881
 delay_cash Total Sum
-                 delay_cash
-strategy_name              
-dynamic_TF_carry  11.534469
+                  delay_cash
+strategy_name               
+dynamic_TF_carry -341.260163
 bid_ask_cash Sum
                                  bid_ask_cash
 strategy_name    instrument_code             
-dynamic_TF_carry EUR_micro          -0.961206
+dynamic_TF_carry BITCOIN            -1.725725
+                 BUND               -4.173186
+                 COTTON2            -7.669888
+                 CRUDE_W_micro      -1.150483
+                 LIVECOW           -11.504832
+                 WHEAT               -4.79368
 bid_ask_cash Total Sum
                  bid_ask_cash
 strategy_name                
-dynamic_TF_carry    -0.961206
+dynamic_TF_carry   -31.017794
 execution_cash Sum
                                  execution_cash
 strategy_name    instrument_code               
-dynamic_TF_carry EUR_micro                 -0.0
+dynamic_TF_carry BITCOIN              -0.766989
+                 BUND                  8.346372
+                 COTTON2              61.359104
+                 CRUDE_W_micro        -2.300966
+                 LIVECOW                   -0.0
+                 WHEAT                  9.58736
 execution_cash Total Sum
                  execution_cash
 strategy_name                  
-dynamic_TF_carry           -0.0
+dynamic_TF_carry      76.224881
 versus_limit_cash Sum
                                  versus_limit_cash
 strategy_name    instrument_code                  
-dynamic_TF_carry EUR_micro               -1.922411
+dynamic_TF_carry BITCOIN                 -4.218438
+                 BUND                          0.0
+                 COTTON2                 46.019328
+                 CRUDE_W_micro           -4.601933
+                 LIVECOW                -23.009664
+                 WHEAT                        -0.0
 versus_limit_cash Total Sum
                  versus_limit_cash
 strategy_name                     
-dynamic_TF_carry         -1.922411
+dynamic_TF_carry         14.189293
 versus_parent_limit_cash Sum
                                  versus_parent_limit_cash
 strategy_name    instrument_code                         
-dynamic_TF_carry EUR_micro                              0
+dynamic_TF_carry BITCOIN                                0
+                 BUND                                   0
+                 COTTON2                                0
+                 CRUDE_W_micro                          0
+                 LIVECOW                                0
+                 WHEAT                                  0
 versus_parent_limit_cash Total Sum
                  versus_parent_limit_cash
 strategy_name                            
@@ -87,11 +137,16 @@ dynamic_TF_carry                        0
 total_trading_cash Sum
                                  total_trading_cash
 strategy_name    instrument_code                   
-dynamic_TF_carry EUR_micro                -0.961206
+dynamic_TF_carry BITCOIN                  -2.492714
+                 BUND                      4.173186
+                 COTTON2                  53.689216
+                 CRUDE_W_micro             -3.45145
+                 LIVECOW                 -11.504832
+                 WHEAT                      4.79368
 total_trading_cash Total Sum
                  total_trading_cash
 strategy_name                      
-dynamic_TF_carry          -0.961206
+dynamic_TF_carry          45.207087
 
 ********************************************************************************
                                  END OF REPORT                                  
