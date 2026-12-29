@@ -1,135 +1,15 @@
 
 ********************************************************************************
-Trades report produced on 28/12/2026 22:49 from 27/12/2026 22:49 to 28/12/2026 22:49
+Trades report produced on 29/12/2026 22:49 from 28/12/2026 22:49 to 29/12/2026 22:49
 ********************************************************************************
 
 
-
-=============================================================================================
-                                        Broker orders                                        
-=============================================================================================
-
-      instrument_code     strategy_name contract_date       fill_datetime  fill  filled_price
-36832            BUND  dynamic_TF_carry    [20270300] 2026-12-28 12:34:33  [-1]      123.0900
-36833             CAC  dynamic_TF_carry    [20270100] 2026-12-28 12:34:36   [1]     8407.5000
-36834         EURO600  dynamic_TF_carry    [20270300] 2026-12-28 12:37:54   [1]      662.2000
-36831         EURO600  dynamic_TF_carry    [20270300] 2026-12-28 12:34:30   [1]      662.2000
-36835       EUR_micro  dynamic_TF_carry    [20270300] 2026-12-28 15:00:16   [1]        1.0705
-
-
-======================================================================================================================================================
-                                                                        Delays                                                                        
-======================================================================================================================================================
-
-      instrument_code     strategy_name parent_reference_datetime      submit_datetime        fill_datetime submit_minus_generated filled_minus_submit
-36832            BUND  dynamic_TF_carry       2026-12-23 00:00:00  2026-12-28 12:34:31  2026-12-28 12:34:33               477271.0                 2.0
-36833             CAC  dynamic_TF_carry       2026-12-24 00:00:00  2026-12-28 12:34:35  2026-12-28 12:34:36               390875.0                 1.0
-36834         EURO600  dynamic_TF_carry       2026-12-23 00:00:00  2026-12-28 12:37:39  2026-12-28 12:37:54               477459.0                15.0
-36831         EURO600  dynamic_TF_carry       2026-12-23 00:00:00  2026-12-28 12:34:29  2026-12-28 12:34:30               477269.0                 1.0
-36835       EUR_micro  dynamic_TF_carry       2026-12-24 00:00:00  2026-12-28 15:00:05  2026-12-28 15:00:16               399605.0                11.0
-
-
-==============================================================================================================================================================================================================================
-                                                                                                   Slippage (ticks per lot)                                                                                                   
-==============================================================================================================================================================================================================================
-
-      instrument_code     strategy_name trade parent_reference_price parent_limit_price mid_price side_price offside_price limit_price filled_price    delay  bid_ask execution versus_limit versus_parent_limit total_trading
-36832            BUND  dynamic_TF_carry  [-1]                 123.23               None   123.085     123.08        123.09      123.09       123.09   -0.145   -0.005      0.01         -0.0                 NaN         0.005
-36833             CAC  dynamic_TF_carry   [1]                 8394.0               None    8407.0     8407.5        8406.5      8406.5       8407.5    -13.0     -0.5       0.0         -1.0                 NaN          -0.5
-36834         EURO600  dynamic_TF_carry   [1]                  659.6               None    662.25      662.3         662.2       662.2        662.2    -2.65    -0.05       0.1          0.0                 NaN          0.05
-36831         EURO600  dynamic_TF_carry   [1]                  659.6               None     662.1      662.2         662.0       662.0        662.2     -2.5     -0.1       0.0         -0.2                 NaN          -0.1
-36835       EUR_micro  dynamic_TF_carry   [1]                 1.0745               None   1.07055     1.0706        1.0705      1.0705       1.0705  0.00395 -0.00005    0.0001          0.0                 NaN       0.00005
-
-
-==============================================================================================================================================================
-                                                     Slippage (normalised by annual vol, BP of annual SR)                                                     
-==============================================================================================================================================================
-
-      instrument_code     strategy_name trade last_annual_vol   delay_vol bid_ask_vol execution_vol versus_limit_vol versus_parent_limit_vol total_trading_vol
-36832            BUND  dynamic_TF_carry  [-1]        5.838406 -248.355458   -8.563981     17.127963             -0.0                     NaN          8.563981
-36833             CAC  dynamic_TF_carry   [1]     1158.114819 -112.251391   -4.317361           0.0        -8.634722                     NaN         -4.317361
-36834         EURO600  dynamic_TF_carry   [1]       90.938599 -291.405413   -5.498215     10.996431              0.0                     NaN          5.498215
-36831         EURO600  dynamic_TF_carry   [1]       90.938599 -274.910767  -10.996431           0.0       -21.992861                     NaN        -10.996431
-36835       EUR_micro  dynamic_TF_carry   [1]        0.073636  536.420593   -6.790134     13.580268              0.0                     NaN          6.790134
-
-
-========================================================================================================================================================================
-                                                                      Slippage (In base currency)                                                                       
-========================================================================================================================================================================
-
-      instrument_code     strategy_name trade value_of_price_point  delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
-36832            BUND  dynamic_TF_carry  [-1]           836.035401 -121.225133    -4.180177       8.360354              -0.0                      NaN           4.180177
-36833             CAC  dynamic_TF_carry   [1]             8.360354 -108.684602    -4.180177            0.0         -8.360354                      NaN          -4.180177
-36834         EURO600  dynamic_TF_carry   [1]             41.80177 -110.774691    -2.090089       4.180177               0.0                      NaN           2.090089
-36831         EURO600  dynamic_TF_carry   [1]             41.80177 -104.504425    -4.180177            0.0         -8.360354                      NaN          -4.180177
-36835       EUR_micro  dynamic_TF_carry   [1]          9790.100251   38.670896    -0.489505        0.97901               0.0                      NaN           0.489505
-
-delay_cash Sum
-                                  delay_cash
-strategy_name    instrument_code            
-dynamic_TF_carry BUND            -121.225133
-                 CAC             -108.684602
-                 EURO600         -215.279116
-                 EUR_micro         38.670896
-delay_cash Total Sum
-                  delay_cash
-strategy_name               
-dynamic_TF_carry -406.517955
-bid_ask_cash Sum
-                                 bid_ask_cash
-strategy_name    instrument_code             
-dynamic_TF_carry BUND               -4.180177
-                 CAC                -4.180177
-                 EURO600            -6.270266
-                 EUR_micro          -0.489505
-bid_ask_cash Total Sum
-                 bid_ask_cash
-strategy_name                
-dynamic_TF_carry   -15.120125
-execution_cash Sum
-                                 execution_cash
-strategy_name    instrument_code               
-dynamic_TF_carry BUND                  8.360354
-                 CAC                        0.0
-                 EURO600               4.180177
-                 EUR_micro              0.97901
-execution_cash Total Sum
-                 execution_cash
-strategy_name                  
-dynamic_TF_carry      13.519541
-versus_limit_cash Sum
-                                 versus_limit_cash
-strategy_name    instrument_code                  
-dynamic_TF_carry BUND                         -0.0
-                 CAC                     -8.360354
-                 EURO600                 -8.360354
-                 EUR_micro                     0.0
-versus_limit_cash Total Sum
-                 versus_limit_cash
-strategy_name                     
-dynamic_TF_carry        -16.720708
-versus_parent_limit_cash Sum
-                                 versus_parent_limit_cash
-strategy_name    instrument_code                         
-dynamic_TF_carry BUND                                   0
-                 CAC                                    0
-                 EURO600                                0
-                 EUR_micro                              0
-versus_parent_limit_cash Total Sum
-                 versus_parent_limit_cash
-strategy_name                            
-dynamic_TF_carry                        0
-total_trading_cash Sum
-                                 total_trading_cash
-strategy_name    instrument_code                   
-dynamic_TF_carry BUND                      4.180177
-                 CAC                      -4.180177
-                 EURO600                  -2.090089
-                 EUR_micro                 0.489505
-total_trading_cash Total Sum
-                 total_trading_cash
-strategy_name                      
-dynamic_TF_carry          -1.600583
+No trades
+No trades
+No trades
+No trades
+No trades
+No trades
 
 ********************************************************************************
                                  END OF REPORT                                  
