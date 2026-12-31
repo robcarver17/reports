@@ -1,15 +1,211 @@
 
 ********************************************************************************
-Trades report produced on 30/12/2026 22:49 from 29/12/2026 22:49 to 30/12/2026 22:49
+Trades report produced on 31/12/2026 22:49 from 30/12/2026 22:49 to 31/12/2026 22:49
 ********************************************************************************
 
 
-No trades
-No trades
-No trades
-No trades
-No trades
-No trades
+
+=============================================================================================
+                                        Broker orders                                        
+=============================================================================================
+
+      instrument_code     strategy_name contract_date       fill_datetime  fill  filled_price
+36837             CAC  dynamic_TF_carry    [20270100] 2026-12-31 08:00:10  [-1]     8363.5000
+36836      CHINAA-CON  dynamic_TF_carry    [20270100] 2026-12-31 02:02:05  [-1]     2241.2000
+36843         COTTON2  dynamic_TF_carry    [20270500] 2026-12-31 19:30:02   [0]           NaN
+36845         COTTON2  dynamic_TF_carry    [20270500] 2026-12-31 14:30:14  [-1]       85.0300
+36839         COTTON2  dynamic_TF_carry    [20270500] 2026-12-31 19:30:02   [0]           NaN
+36842   CRUDE_W_micro  dynamic_TF_carry    [20270400] 2026-12-31 14:13:05  [-1]       79.0200
+36844   CRUDE_W_micro  dynamic_TF_carry    [20270400] 2026-12-31 14:23:13  [-1]       79.1000
+36841              DX  dynamic_TF_carry    [20270300] 2026-12-31 14:12:30   [1]      106.8350
+36846       EUR_micro  dynamic_TF_carry    [20270300] 2026-12-31 15:00:08  [-1]        1.0607
+36838        HANGTECH  dynamic_TF_carry    [20261200] 2026-12-31 10:50:21   [1]     3534.0000
+36848         LIVECOW  dynamic_TF_carry    [20270400] 2026-12-31 15:30:02   [1]      231.5500
+36840        MSCIEAFA  dynamic_TF_carry    [20270300] 2026-12-31 14:12:28   [1]     3004.0000
+36847         RUSSELL  dynamic_TF_carry    [20270300] 2026-12-31 15:00:10  [-1]     2640.7000
+
+
+======================================================================================================================================================
+                                                                        Delays                                                                        
+======================================================================================================================================================
+
+      instrument_code     strategy_name parent_reference_datetime      submit_datetime        fill_datetime submit_minus_generated filled_minus_submit
+36836      CHINAA-CON  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 02:02:01  2026-12-31 02:02:05                93721.0                 4.0
+36837             CAC  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 08:00:09  2026-12-31 08:00:10               115209.0                 1.0
+36838        HANGTECH  dynamic_TF_carry       1974-05-01 09:31:00  1974-05-01 10:31:00  2026-12-31 10:50:21                 3600.0        1662077961.0
+36840        MSCIEAFA  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 14:10:08  2026-12-31 14:12:28               137408.0               140.0
+36841              DX  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 14:12:30  2026-12-31 14:12:30               137550.0                 0.0
+36842   CRUDE_W_micro  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 14:13:04  2026-12-31 14:13:05               137584.0                 1.0
+36844   CRUDE_W_micro  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 14:23:11  2026-12-31 14:23:13               138191.0                 2.0
+36846       EUR_micro  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 15:00:01  2026-12-31 15:00:08               140401.0                 7.0
+36847         RUSSELL  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 15:00:10  2026-12-31 15:00:10               140410.0                 0.0
+36848         LIVECOW  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 15:30:02  2026-12-31 15:30:02               142202.0                 0.0
+36843         COTTON2  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 14:13:05  2026-12-31 19:30:02               137585.0             19017.0
+36845         COTTON2  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 14:23:13  2026-12-31 14:30:14               138193.0               421.0
+36839         COTTON2  dynamic_TF_carry       2026-12-30 00:00:00  2026-12-31 14:00:07  2026-12-31 19:30:02               136807.0             19795.0
+
+
+==============================================================================================================================================================================================================================
+                                                                                                   Slippage (ticks per lot)                                                                                                   
+==============================================================================================================================================================================================================================
+
+      instrument_code     strategy_name trade parent_reference_price parent_limit_price mid_price side_price offside_price limit_price filled_price    delay  bid_ask execution versus_limit versus_parent_limit total_trading
+36836      CHINAA-CON  dynamic_TF_carry  [-1]                 2254.8               None    2241.1     2241.0        2241.2      2241.2       2241.2    -13.7     -0.1       0.2         -0.0                 NaN           0.1
+36837             CAC  dynamic_TF_carry  [-1]                 8397.5               None    8367.0     8366.5        8367.5      8367.5       8363.5    -30.5     -0.5      -3.0         -4.0                 NaN          -3.5
+36838        HANGTECH  dynamic_TF_carry   [1]                    NaN               None       NaN        NaN           NaN         NaN       3534.0      NaN      NaN       NaN          NaN                 NaN           NaN
+36840        MSCIEAFA  dynamic_TF_carry   [1]                 3006.9               None    3001.4     3001.5        3001.3      3001.3       3004.0      5.5     -0.1      -2.5         -2.7                 NaN          -2.6
+36841              DX  dynamic_TF_carry   [1]                106.725               None   106.885     106.89        106.88      106.88      106.835    -0.16   -0.005     0.055        0.045                 NaN          0.05
+36842   CRUDE_W_micro  dynamic_TF_carry  [-1]                  75.28               None     79.04      79.02         79.06       79.06        79.02     3.76    -0.02      -0.0        -0.04                 NaN         -0.02
+36844   CRUDE_W_micro  dynamic_TF_carry  [-1]                  75.28               None    79.125       79.1         79.15       79.15         79.1    3.845   -0.025      -0.0        -0.05                 NaN        -0.025
+36846       EUR_micro  dynamic_TF_carry  [-1]                 1.0632               None   1.06065     1.0606        1.0607      1.0607       1.0607 -0.00255 -0.00005    0.0001         -0.0                 NaN       0.00005
+36847         RUSSELL  dynamic_TF_carry  [-1]                 2654.7               None   2641.05     2640.9        2641.2      2641.2       2640.7   -13.65    -0.15      -0.2         -0.5                 NaN         -0.35
+36848         LIVECOW  dynamic_TF_carry   [1]                230.975               None  231.5375     231.55       231.525     231.525       231.55  -0.5625  -0.0125       0.0       -0.025                 NaN       -0.0125
+36843         COTTON2  dynamic_TF_carry  [-1]                  85.84               None     85.52       85.5         85.54       85.54          NaN    -0.32    -0.02       NaN          NaN                 NaN           NaN
+36845         COTTON2  dynamic_TF_carry  [-1]                  85.84               None    85.255      85.24         85.27       85.27        85.03   -0.585   -0.015     -0.21        -0.24                 NaN        -0.225
+36839         COTTON2  dynamic_TF_carry  [-1]                  85.84               None     85.55      85.53         85.57       85.57          NaN    -0.29    -0.02       NaN          NaN                 NaN           NaN
+
+
+===============================================================================================================================================================
+                                                     Slippage (normalised by annual vol, BP of annual SR)                                                      
+===============================================================================================================================================================
+
+      instrument_code     strategy_name trade last_annual_vol    delay_vol bid_ask_vol execution_vol versus_limit_vol versus_parent_limit_vol total_trading_vol
+36836      CHINAA-CON  dynamic_TF_carry  [-1]      394.139362  -347.592789   -2.537174      5.074347             -0.0                     NaN          2.537174
+36837             CAC  dynamic_TF_carry  [-1]     1092.422006  -279.196133   -4.576986    -27.461915       -36.615886                     NaN        -32.038901
+36838        HANGTECH  dynamic_TF_carry   [1]     1147.795846          NaN         NaN           NaN              NaN                     NaN               NaN
+36840        MSCIEAFA  dynamic_TF_carry   [1]      482.539422   113.980325    -2.07237    -51.809238       -55.953978                     NaN        -53.881608
+36841              DX  dynamic_TF_carry   [1]        5.810498  -275.363658   -8.605114     94.656257        77.446029                     NaN         86.051143
+36842   CRUDE_W_micro  dynamic_TF_carry  [-1]       33.724902  1114.903177   -5.930336          -0.0       -11.860672                     NaN         -5.930336
+36844   CRUDE_W_micro  dynamic_TF_carry  [-1]       33.724902  1140.107106    -7.41292          -0.0        -14.82584                     NaN          -7.41292
+36846       EUR_micro  dynamic_TF_carry  [-1]        0.071502  -356.635429   -6.992852     13.985703             -0.0                     NaN          6.992852
+36847         RUSSELL  dynamic_TF_carry  [-1]      538.425873  -253.516792   -2.785899     -3.714532        -9.286329                     NaN         -6.500431
+36848         LIVECOW  dynamic_TF_carry   [1]       32.991369  -170.499139    -3.78887           0.0         -7.57774                     NaN          -3.78887
+36843         COTTON2  dynamic_TF_carry  [-1]       17.474842  -183.120393  -11.445025           NaN              NaN                     NaN               NaN
+36845         COTTON2  dynamic_TF_carry  [-1]       17.474842  -334.766969   -8.583768   -120.172758      -137.340295                     NaN       -128.756526
+36839         COTTON2  dynamic_TF_carry  [-1]       17.474842  -165.952856  -11.445025           NaN              NaN                     NaN               NaN
+
+
+========================================================================================================================================================================
+                                                                      Slippage (In base currency)                                                                       
+========================================================================================================================================================================
+
+      instrument_code     strategy_name trade value_of_price_point  delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
+36836      CHINAA-CON  dynamic_TF_carry  [-1]            19.688915 -269.738137    -1.968892       3.937783              -0.0                      NaN           1.968892
+36837             CAC  dynamic_TF_carry  [-1]             8.339437 -254.352825    -4.169718     -25.018311        -33.357748                      NaN         -29.188029
+36838        HANGTECH  dynamic_TF_carry   [1]             5.021498         NaN          NaN            NaN               NaN                      NaN                NaN
+36840        MSCIEAFA  dynamic_TF_carry   [1]             39.37783  216.578067    -3.937783     -98.444576       -106.320142                      NaN        -102.382359
+36841              DX  dynamic_TF_carry   [1]           787.556606 -126.009057    -3.937783      43.315613         35.440047                      NaN           39.37783
+36842   CRUDE_W_micro  dynamic_TF_carry  [-1]            78.755661  296.121284    -1.575113           -0.0         -3.150226                      NaN          -1.575113
+36844   CRUDE_W_micro  dynamic_TF_carry  [-1]            78.755661  302.815515    -1.968892           -0.0         -3.937783                      NaN          -1.968892
+36846       EUR_micro  dynamic_TF_carry  [-1]           9844.45757  -25.103367    -0.492223       0.984446              -0.0                      NaN           0.492223
+36847         RUSSELL  dynamic_TF_carry  [-1]             3.937783  -53.750738    -0.590667      -0.787557         -1.968892                      NaN          -1.378224
+36848         LIVECOW  dynamic_TF_carry   [1]           315.022642 -177.200236    -3.937783            0.0         -7.875566                      NaN          -3.937783
+36843         COTTON2  dynamic_TF_carry  [-1]           393.778303 -126.009057    -7.875566            NaN               NaN                      NaN                NaN
+36845         COTTON2  dynamic_TF_carry  [-1]           393.778303 -230.360307    -5.906675     -82.693444        -94.506793                      NaN         -88.600118
+36839         COTTON2  dynamic_TF_carry  [-1]           393.778303 -114.195708    -7.875566            NaN               NaN                      NaN                NaN
+
+delay_cash Sum
+                                  delay_cash
+strategy_name    instrument_code            
+dynamic_TF_carry CAC             -254.352825
+                 CHINAA-CON      -269.738137
+                 COTTON2         -470.565072
+                 CRUDE_W_micro    598.936799
+                 DX              -126.009057
+                 EUR_micro        -25.103367
+                 HANGTECH                  0
+                 LIVECOW         -177.200236
+                 MSCIEAFA         216.578067
+                 RUSSELL          -53.750738
+delay_cash Total Sum
+                  delay_cash
+strategy_name               
+dynamic_TF_carry -561.204568
+bid_ask_cash Sum
+                                 bid_ask_cash
+strategy_name    instrument_code             
+dynamic_TF_carry CAC                -4.169718
+                 CHINAA-CON         -1.968892
+                 COTTON2           -21.657807
+                 CRUDE_W_micro      -3.544005
+                 DX                 -3.937783
+                 EUR_micro          -0.492223
+                 HANGTECH                   0
+                 LIVECOW            -3.937783
+                 MSCIEAFA           -3.937783
+                 RUSSELL            -0.590667
+bid_ask_cash Total Sum
+                 bid_ask_cash
+strategy_name                
+dynamic_TF_carry   -44.236661
+execution_cash Sum
+                                 execution_cash
+strategy_name    instrument_code               
+dynamic_TF_carry CAC                 -25.018311
+                 CHINAA-CON            3.937783
+                 COTTON2             -82.693444
+                 CRUDE_W_micro             -0.0
+                 DX                   43.315613
+                 EUR_micro             0.984446
+                 HANGTECH                     0
+                 LIVECOW                    0.0
+                 MSCIEAFA            -98.444576
+                 RUSSELL              -0.787557
+execution_cash Total Sum
+                 execution_cash
+strategy_name                  
+dynamic_TF_carry    -158.706044
+versus_limit_cash Sum
+                                 versus_limit_cash
+strategy_name    instrument_code                  
+dynamic_TF_carry CAC                    -33.357748
+                 CHINAA-CON                   -0.0
+                 COTTON2                -94.506793
+                 CRUDE_W_micro           -7.088009
+                 DX                      35.440047
+                 EUR_micro                    -0.0
+                 HANGTECH                        0
+                 LIVECOW                 -7.875566
+                 MSCIEAFA              -106.320142
+                 RUSSELL                 -1.968892
+versus_limit_cash Total Sum
+                 versus_limit_cash
+strategy_name                     
+dynamic_TF_carry       -215.677102
+versus_parent_limit_cash Sum
+                                 versus_parent_limit_cash
+strategy_name    instrument_code                         
+dynamic_TF_carry CAC                                    0
+                 CHINAA-CON                             0
+                 COTTON2                                0
+                 CRUDE_W_micro                          0
+                 DX                                     0
+                 EUR_micro                              0
+                 HANGTECH                               0
+                 LIVECOW                                0
+                 MSCIEAFA                               0
+                 RUSSELL                                0
+versus_parent_limit_cash Total Sum
+                 versus_parent_limit_cash
+strategy_name                            
+dynamic_TF_carry                        0
+total_trading_cash Sum
+                                 total_trading_cash
+strategy_name    instrument_code                   
+dynamic_TF_carry CAC                     -29.188029
+                 CHINAA-CON                1.968892
+                 COTTON2                 -88.600118
+                 CRUDE_W_micro            -3.544005
+                 DX                        39.37783
+                 EUR_micro                 0.492223
+                 HANGTECH                         0
+                 LIVECOW                  -3.937783
+                 MSCIEAFA               -102.382359
+                 RUSSELL                  -1.378224
+total_trading_cash Total Sum
+                 total_trading_cash
+strategy_name                      
+dynamic_TF_carry        -187.191573
 
 ********************************************************************************
                                  END OF REPORT                                  
